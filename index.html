@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Starter — Vercel</title>
+    <link rel="icon" href="/favicon.ico">
+    <style>
+      :root { --bg:#0b1020; --fg:#e6e8ee; --card:#151b2f; --muted:#9aa3b2; }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--fg); }
+      .wrap { min-height: 100svh; display: grid; place-items: center; padding: 24px; }
+      .card { width:100%; max-width:880px; background:var(--card); border:1px solid #232a45; border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+      h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 36px); }
+      p { margin: 6px 0; color: var(--muted); }
+      code { background: #0f1430; padding: .2rem .4rem; border-radius: 6px; }
+      .grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); margin-top: 18px; }
+      .tile { border:1px solid #232a45; border-radius: 14px; padding: 14px; background:#0e1429; }
+      a.tile { display:block; text-decoration:none; color:inherit; }
+      .muted { color: var(--muted); font-size: 14px; }
+      .row { display:flex; gap:10px; flex-wrap:wrap; margin-top: 16px; }
+      .btn { padding:.65rem 1rem; border:1px solid #384060; border-radius:10px; text-decoration:none; color:var(--fg); display:inline-block; }
+      .btn:hover { border-color:#5561a0; }
+      footer { text-align:center; margin-top:18px; color:var(--muted); font-size:13px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <main class="card">
+        <h1>Vercel Starter</h1>
+        <p>Static pages + serverless API routes. Drop-in simple. No build step.</p>
+        <div class="row">
+          <a class="btn" href="/api/hello">/api/hello</a>
+          <a class="btn" href="/api/time">/api/time</a>
+          <a class="btn" href="/api/echo?name=Shane">/api/echo?name=Shane</a>
+          <a class="btn" href="/api/health">/api/health</a>
+          <a class="btn" href="/api/random">/api/random</a>
+          <a class="btn" href="/about.html">About page</a>
+        </div>
+        <div class="grid">
+          <div class="tile">
+            <strong>Pages</strong>
+            <p class="muted">Add any <code>.html</code> file at the project root.</p>
+          </div>
+          <div class="tile">
+            <strong>API Routes</strong>
+            <p class="muted">Add files to <code>/api</code>. Each file exports a default handler.</p>
+          </div>
+          <div class="tile">
+            <strong>Deploy</strong>
+            <p class="muted">Push to GitHub → Vercel → New Project → Deploy.</p>
+          </div>
+          <div class="tile">
+            <strong>Ready to scale</strong>
+            <p class="muted">You can later swap to Next.js, Remix, etc. without changing the domain.</p>
+          </div>
+        </div>
+        <footer>Tip: customize <code>404.html</code> for missing pages.</footer>
+      </main>
+    </div>
+  </body>
+</html>
